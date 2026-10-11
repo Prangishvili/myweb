@@ -39,7 +39,7 @@ const REPEL_FALLOFF_EXPONENT = 6;
 
 type RepelSettings = { radiusRatio: number; strength: number; falloffExponent: number };
 
-const HEADER_ELEMENT_IDS = ["brand", "Works", "Exhibition", "Motion", "Information", "Contact"];
+const HEADER_ELEMENT_IDS = ["brand", "Works", "Motion", "Information", "Contact"];
 
 function createCircleTexture(): THREE.Texture {
   const size = 1024;
