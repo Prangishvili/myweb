@@ -71,9 +71,9 @@ export default function Header() {
         >
           {site.name}
         </Link>
-        <div className="hidden sm:col-start-4 sm:col-span-5 sm:block">
+        <div className="group hidden sm:col-start-4 sm:col-span-5 sm:flex sm:w-fit sm:flex-col">
           {navItems.map((item, i) => (
-            <span key={item.label}>
+            <span key={item.label} className={i > 0 ? "hidden group-hover:block group-focus-within:block" : undefined}>
               <Link
                 href={item.href}
                 onClick={(e) => {
@@ -90,7 +90,6 @@ export default function Header() {
               >
                 {item.label}
               </Link>
-              {i < navItems.length - 1 && <span>, </span>}
             </span>
           ))}
         </div>
