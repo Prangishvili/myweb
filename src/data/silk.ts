@@ -21,7 +21,7 @@ export const silk = {
     url: "https://apps.apple.com/us/app/silk-bank/id6463405199",
   },
   credits: [
-    { label: "Senior Product Designer", value: "Oto Prangi" },
+    { label: "Lead Product Designer", value: "Oto Prangi" },
     { label: "Creative Direction", value: "Giga Kobidze" },
     { label: "Client", value: "Silk" },
     { label: "Year", value: "2024–2025" },
